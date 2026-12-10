@@ -1,4 +1,4 @@
-// 1. Hexagonal Mesh Topology: 6 Outer Routers + 1 Central Core Router (R7)
+// 1. Hexagonal Mesh Topology: 6 Outer Routers + 1 Central Core Router (R7) 
 const nodes = [
   { id: "R1", x: 120, y: 200 },
   { id: "R2", x: 250, y: 70 },
