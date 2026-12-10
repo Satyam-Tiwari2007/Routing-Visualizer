@@ -7,7 +7,7 @@ const nodes = [
   { id: "R5", x: 510, y: 330 }, 
   { id: "R6", x: 250, y: 330 },
   { id: "R7", x: 380, y: 200 }
-];
+]; 
 
 const edges = [
   // Outer Hexagon Ring
